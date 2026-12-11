@@ -1,7 +1,9 @@
 # KATRIN data analysis
+# KATRIN data analysis
 
-This repository contains the Python and Stan code used for the KATRIN KNM5
-analysis with three probabilistic models. The workflow has three stages:
+**Associated paper:** [arXiv:2612.15661](https://arxiv.org/abs/2612.15661)
+
+This repository contains the Python and Stan code used for the KATRIN KNM5 analysis with three probabilistic models. The workflow has three stages:
 
 1. **Build the interpolation grid** from the experimental JSON inputs.
 2. **Fit one of the three Stan models** using CmdStanPy. The posterior samples
@@ -128,7 +130,6 @@ used for the analysis; exact package versions are not pinned in this archive.
 - The generated `Grid/data_interpolation_grid.json` is not present in the
   supplied source archive; it must be generated before running the models.
 - The `Probabilistic_Model/Results/` directory contains reference results 
-- from our analysis and is not initially empty.
+  from our analysis and is not initially empty.
 - `MODEL_NUMBER` must match between `run_models.py` and `plot_maker.py`.
-- Do not commit large generated caches, matrices, chain CSVs or result files
-  unless they are intentionally part of the reproducibility package.
+
