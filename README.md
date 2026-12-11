@@ -1,5 +1,4 @@
 # KATRIN data analysis
-# KATRIN data analysis
 
 **Associated paper:** [arXiv:2612.15661](https://arxiv.org/abs/2612.15661)
 
